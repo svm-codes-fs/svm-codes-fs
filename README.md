@@ -226,7 +226,7 @@ current_focus:
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quoteColor=A855F7&bgColor=0d1117&borderColor=7C3AED" alt="Random dev quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=2500&color=A855F7&center=true&vCenter=true&width=800&height=40&random=true&lines=Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;First%2C+solve+the+problem.+Then%2C+write+the+code.+%E2%80%94+John+Johnson;Premature+optimization+is+the+root+of+all+evil.+%E2%80%94+Donald+Knuth;Simplicity+is+prerequisite+for+reliability.+%E2%80%94+Edsger+Dijkstra;Make+it+work%2C+make+it+right%2C+make+it+fast.+%E2%80%94+Kent+Beck" alt="Rotating dev quotes" />
 
 <br/>
 
