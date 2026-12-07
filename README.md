@@ -226,6 +226,10 @@ current_focus:
 
 <br/><br/>
 
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quoteColor=A855F7&bgColor=0d1117&borderColor=7C3AED" alt="Random dev quote" />
+
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient&customColorList=20,11,6&section=footer" width="100%"/>
 
 </div>
